@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>nils</title>
+<meta name="description" content="Solo developer portfolio">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="editor">
+  <div class="tabbar" id="tabbar"></div>
+
+  <div class="body">
+    <nav class="sidebar" id="sidebar" aria-label="File navigation"></nav>
+    <main class="pane" id="pane" tabindex="-1"></main>
+  </div>
+
+  <div class="statusline">
+    <span id="status-left"></span>
+    <span id="status-right"></span>
+  </div>
+</div>
+
+<div class="palette-overlay" id="palette-overlay" hidden>
+  <div class="palette" role="dialog" aria-label="Quick jump">
+    <div class="palette-input-row">
+      <span class="prompt">/</span>
+      <input id="palette-input" type="text" autocomplete="off" spellcheck="false" placeholder="jump to a page or project">
+    </div>
+    <div class="palette-results" id="palette-results"></div>
+    <div class="palette-hint">&uarr;&darr; move &nbsp; enter open &nbsp; esc close</div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

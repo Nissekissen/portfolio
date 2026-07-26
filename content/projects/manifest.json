@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "receptbasen",
+    "name": "receptbasen",
+    "stack": ["rails", "postgres"],
+    "live": "https://receptbasen.se",
+    "source": "https://github.com/nissekissen/receptbasen"
+  },
+  {
+    "slug": "trams",
+    "name": "trams",
+    "stack": ["ruby/sinatra", "postgres", "swiftui"],
+    "live": "https://tramsapp.com",
+    "source": "https://github.com/nissekissen/trams-web"
+  }
+]

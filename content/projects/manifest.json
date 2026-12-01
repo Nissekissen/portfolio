@@ -12,5 +12,11 @@
     "stack": ["ruby/sinatra", "postgres", "swiftui"],
     "live": "https://tramsapp.com",
     "source": "https://github.com/nissekissen/trams-web"
+  },
+  {
+    "slug": "n-text",
+    "name: "n-text",
+    "stack": ["c"],
+    "source": "https://github.com/nissekissen/n-text"
   }
 ]

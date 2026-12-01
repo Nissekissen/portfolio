@@ -6,14 +6,12 @@
 |  |\   | |  | |  `----.----)   |   
 |__| \__| |__| |_______|_______/    
 
-# nils@lth
+# nils@lund university
           
 **role** - solo dev/freelancer, engineering student @ Lunds Tekniska Högskola                          
-**stack** — ruby/rails, javascript, python, docker, postgres
-**building** — a recipe app, a transit logging app
+**stack** — ruby/rails, typescript/javascript, scala
+**studying** — First year of Computer Science & Engineering at Lund University Faculty of Engineering
 **langs** — svenska, english
 
-everything linked below is real and running, not a demo.
-
-- [projects](#/projects) — see what's shipped
-- [contact](#/contact) — email, github, linkedin
+- [projects](#/projects) — my projects
+- [contact](#/contact) — email, github

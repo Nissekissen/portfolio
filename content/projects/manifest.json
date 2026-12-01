@@ -15,7 +15,7 @@
   },
   {
     "slug": "n-text",
-    "name: "n-text",
+    "name": "n-text",
     "stack": ["c"],
     "source": "https://github.com/nissekissen/n-text"
   }

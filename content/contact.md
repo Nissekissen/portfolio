@@ -1,4 +1,3 @@
 **email** — nils.m.lindblad@gmail.com
-**github** — github.com/nissekissen
-
-prefer email for anything real, github for code.
+**github** — https://github.com/nissekissen
+**linkedin** - https://www.linkedin.com/in/nils-lindblad-a7a406188/

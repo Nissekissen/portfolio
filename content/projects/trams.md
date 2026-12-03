@@ -1,8 +1,5 @@
 # Trams
 
-transit tracking web app, originally cookie-session based.
+A lightweight transit tracking web app for Gothenburg trams
 
-currently exploring a native iOS client — SwiftUI on top,
-token-based auth in the iOS Keychain in place of cookie sessions.
-
-<!-- rails · swiftui -->
+<!-- ruby/sinatra · postgres -->
